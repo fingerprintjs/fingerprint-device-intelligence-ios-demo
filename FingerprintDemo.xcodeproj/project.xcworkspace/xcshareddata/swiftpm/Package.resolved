@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/fingerprintjs/fingerprint-ios",
       "state" : {
-        "revision" : "76b8993fefa10cadcc1de3dc2f3e96c0c634b251",
-        "version" : "4.3.0"
+        "revision" : "854a753ce336ace7c711c1bfe19021b92638bbda",
+        "version" : "4.4.0"
       }
     },
     {
